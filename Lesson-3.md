@@ -1,10 +1,10 @@
 # Python Tutorial (Part III)
 
-# # Standard Library
+## Standard Library
 * array
 * math
 * re
-# # Virtual environment
-# # Third-part Library
+## Virtual environment
+## Third-part Library
 * Numpy
 * Scipy
