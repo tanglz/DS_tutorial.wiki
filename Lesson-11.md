@@ -1,10 +1,10 @@
 # Tree
-## Create
-## Traverse
+*Create
+*Traverse
 
-## Binary Search Tree
-## Create
-## Insert
-## Search
-## Delete
-## Display
+#Binary Search Tree
+* Create
+* Insert
+* Search
+* Delete
+* Display
