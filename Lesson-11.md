@@ -1,7 +1,7 @@
 # Binary Tree
 * Create
 * Traverse
-* Blance
+* Balance
 
 # Binary Search Tree
 * Create
