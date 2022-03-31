@@ -1,6 +1,6 @@
 # Tree
-*Create
-*Traverse
+* Create
+* Traverse
 
 # Binary Search Tree
 * Create
