@@ -2,7 +2,7 @@
 *Create
 *Traverse
 
-#Binary Search Tree
+# Binary Search Tree
 * Create
 * Insert
 * Search
